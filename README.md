@@ -2,7 +2,7 @@
 
 An Arduino Uno sweeps a servo from 0° to 180°, reads distance from an HC-SR04 every 5° and plots it on an OLED radar display. An LED and buzzer raise an alert when the distance is 30 cm or less.
 
-![Circuit](circuit.png)
+![Circuit](circuit.png.png)
 
 ## Components
 Arduino Uno, HC-SR04, servo, SSD1306 OLED (128×64), buzzer, red LED, 220 Ω resistor
